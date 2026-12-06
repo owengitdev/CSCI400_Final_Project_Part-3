@@ -7,11 +7,5 @@
 # 
 
 
-```c
-
-int main() {
-
-
-}
-
-```
+`baseline.c` - Total change you want to save
+`production-ready-optimized` - Main Project in which you can put in how much money you want to save and change you want to take out
