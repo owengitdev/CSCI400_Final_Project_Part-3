@@ -37,5 +37,14 @@ int main (void) {
         printf("Invalid input.\n");
         return 1;
     }
-    
+    if (get_change(amount, change) != 0) {
+        printf("Error: Invalid amount or change array is NULL.\n");
+        return 1;
+    }
+
+    printf("Change for %lld cents:\n", amount);
+    for (size_t i = 0; i < DENOMINATIONS; i++) {
+        printf("%s: %lld\n", names[i], change[i]);
+    }
+    return 0;
 }
